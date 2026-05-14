@@ -32,7 +32,7 @@ input{
 
 button{
   padding: 10px 15px;
-  background: blue;
+  background: rgb(240, 7, 7);
   color: white;
   border: none;
   cursor: pointer;
@@ -40,7 +40,7 @@ button{
 }
 
 button:hover{
-  background: darkblue;
+  background: rgb(4, 182, 43);
 }
 
 ul{
